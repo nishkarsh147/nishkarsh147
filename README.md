@@ -44,7 +44,7 @@ Welcome to my GitHub profile! I’m an engineering student specializing in **Art
 
 ## Technologies I'm Learning
 
-- [Add a technology you’re currently learning]
+- [AWS]
 - [Add another technology when relevant]
 
 ## GitHub Stats
